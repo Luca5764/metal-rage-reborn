@@ -8,6 +8,7 @@ Metal Rage Online is a mech third-person shooter whose official service ended in
 - Notes, grouped by topic:
   - [How to read these notes](how-to-read.md)
   - [Battles & multiplayer](battles-multiplayer.md)
+  - [Launcher & client setup](launcher-client-setup.md)
 - Support the project: https://ko-fi.com/lucasu
 
 ## What is here
